@@ -1,0 +1,36 @@
+{
+  "version": "v1.0.0",
+  "scope": "Numerical summary of the archived native DRC and Gerber readback. First physical sample pending.",
+  "recorded_eda_version": "JLCEDA Pro V4.1.78",
+  "strict_drc_issue_count_after_reopen": 0,
+  "board_mm": [
+    65.0,
+    95.0
+  ],
+  "corner_radii_mm": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+  ],
+  "board_area_mm2": 6171.565798,
+  "total_enig_mm2": 1041.4316,
+  "enig_percent_single_side": 16.874674,
+  "enig_percent_dual_side": 8.437337,
+  "front": {
+    "enig_mm2": 446.265393,
+    "opening_without_copper_mm2": 0.0,
+    "copper_spacing_mm": 0.150637,
+    "copper_pairs_lt_0_127": 0,
+    "silk_to_opening_mm": 0.18214,
+    "silk_over_opening_mm2": 0.0
+  },
+  "back": {
+    "enig_mm2": 595.166206,
+    "opening_without_copper_mm2": 0.0,
+    "copper_spacing_mm": 0.138697,
+    "copper_pairs_lt_0_127": 0,
+    "silk_to_opening_mm": 0.191644,
+    "silk_over_opening_mm2": 0.0
+  }
+}
