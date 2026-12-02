@@ -1,34 +1,72 @@
 # REI-00 · The First Child
 
-A portrait of Rei Ayanami in white silkscreen on the front. A pilot dossier with gold EVA-00 linework on the back. REI-00 is an unofficial, non-commercial *Neon Genesis Evangelion* fan-art PCB designed in JLCEDA Pro.
+An unofficial, non-commercial *Evangelion* fan-art PCB. Rei Ayanami’s portrait fills the front, and a gold EVA-00 drawing anchors the reverse dossier. Black solder mask, white silkscreen, and ENIG copper form the artwork.
 
-**65 × 95 mm · Two-layer FR-4 · Black solder mask, white silkscreen and ENIG**
+[中文](README.zh-CN.md) · [Fabrication](#fabrication) · [Validation](#validation) · [Release notes](docs/release-v1.1.0.md)
 
-[中文](README.zh-CN.md) · [Engineering workflow](docs/engineering-workflow.md) · [Validation](#validation) · [Download engineering notes](https://github.com/daiz95526-lang/rei-00-pcb-art/releases/tag/v1.0.0)
+![Rei Ayanami's portrait alongside the flipped EVA-00 dossier, rendered from the final Gerbers](assets/rei-00-social-preview.jpg)
 
-## Artwork and fabrication
+The artwork shown here comes from the final Gerber geometry. **Manufacturing files passed design-stage acceptance. The first physical sample is pending.**
 
-- **Front.** White silkscreen and black negative space shape the portrait. Exposed copper picks out the frame and mechanical details.
-- **Back.** The EVA-00 linework is in ENIG. The dossier reads upright when the board is flipped over.
+## Showcase
 
-Copper, solder-mask openings and silkscreen form each face. Gold appears where copper and mask openings overlap. The substrate is 1.6 mm FR-4 with 2 mm corner radii. The board has zero electrical nets, pads, vias or drill holes.
+| Front · Rei Ayanami | Back · EVA-00, flipped for reading |
+| :---: | :---: |
+| [![Rei Ayanami portrait with white silkscreen and gold mechanical details](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Gerber-Front-Final-2080x3040.png)](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Gerber-Front-Final-2080x3040.png) | [![Reverse dossier with full ENIG EVA-00 linework](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Gerber-Back-Final-2080x3040.png)](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Gerber-Back-Final-2080x3040.png) |
 
-The copper and mask artwork was imported at **100 px/mm**. Higher-resolution import and a local adjustment at the outer frame brought tight copper gaps and board-edge clearances within the existing rules. The [engineering workflow](docs/engineering-workflow.md) describes the layer setup, flip orientation and native Gerber readback.
+Select either face for its 2080 × 3040 Gerber preview.
+
+## Artwork as manufacturing layers
+
+The board is **65 × 95 mm** with **2 mm corner radii**, two copper layers, and **1.6 mm FR-4**. It has zero electrical nets, pads, vias, or drill holes. Each face uses three artwork layers.
+
+| Material | Role in the design |
+| --- | --- |
+| Black solder mask | Background, shadows, and negative space |
+| White silkscreen | Portrait highlights, linework, and dossier text |
+| ENIG | Gold areas where copper and solder-mask openings overlap on the same face |
+
+The copper and mask artwork was imported at **100 px/mm** in JLCEDA Pro. After a lower-resolution import narrowed the gaps between copper islands, the higher-resolution import and a local frame adjustment brought the board back within the existing design rules. See the [engineering workflow](REI-00-Standalone-Starter/Rei-Ayanami/08-Docs/engineering-workflow.md) for the six-layer import, back-side orientation, and readback workflow.
+
+```mermaid
+flowchart LR
+    Artwork["Six front and back artwork layers"] --> EDA["JLCEDA Pro layout and native DRC"]
+    EDA --> Gerber["Native Gerber export"]
+    Gerber --> Readback["Geometry checks and both face previews"]
+```
+
+## Fabrication
+
+1. Clone or download the full repository. Open [REI-00-Phase1.eprj3](REI-00-Standalone-Starter/Rei-Ayanami/04-EDA-Project/Native-Final/REI-00-Phase1/REI-00-Phase1.eprj3) with its sibling folders in place, or import the [single-file EPRO2](REI-00-Standalone-Starter/Rei-Ayanami/04-EDA-Project/Native-Final/REI-00-Native-Final.epro2). The recorded acceptance run used **JLCEDA Pro V4.1.78**.
+2. For an independent CAM preview, load the [final Gerber ZIP](REI-00-Standalone-Starter/Rei-Ayanami/05-Manufacturing/Native-Final/REI-00-Native-Final-Gerber.zip). The [SHA-256 manifest](docs/SHA256SUMS) covers the Gerbers and the single-file EDA archive.
+3. Before ordering, use the [manufacturing specification](REI-00-Standalone-Starter/Rei-Ayanami/05-Manufacturing/Order-Specification.md) to review both faces in CAM and check the outline, finish, drill status, and factory order-mark placement. Confirm the final board’s eligibility separately if using a fabrication coupon.
 
 ## Validation
 
 | Recorded check | Final result |
 | --- | --- |
-| JLCEDA Pro V4.1.78 strict DRC after reopening | 0 errors, 0 warnings |
+| Native strict DRC after reopening the project | 0 errors, 0 warnings |
 | Minimum copper spacing, front / back | 0.1506 / 0.1387 mm |
 | Minimum silkscreen-to-opening gap, front / back | 0.1821 / 0.1916 mm |
 | Openings without copper and silkscreen overlap with openings | 0 mm² each |
-| Total ENIG area on both faces | 1,041.432 mm², or 8.437% of the two-face board area |
+| Total ENIG area across both faces | 1,041.432 mm², or 8.437% of the two-face board area |
 
-The [validation record](docs/validation.json) contains values from the archived DRC and Gerber readback. The first physical sample is pending. Fine rear copper corners and front silkscreen coverage remain first-sample checks.
+The [acceptance report](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Final-Acceptance.md) includes the [native DRC record](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Native-DRC-and-PCB-Info.json), [Gerber readback](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Native-Gerber-Readback.json), and first-sample risks. Fine rear copper corners and the front silkscreen’s coverage remain physical checks.
 
-## Public files and rights
+## Project files
 
-The [v1.0.0 package](docs/release-v1.0.0.md) contains the workflow and numerical validation record. The character artwork, six manufacturing layers, native EDA project, Gerber package and artwork-bearing previews remain local pending confirmation of public-distribution rights.
+| Directory | Contents |
+| --- | --- |
+| [`assets/`](assets/) | Cover composed from the final Gerber previews |
+| [`docs/`](docs/) | Release notes and file checksums |
+| [`03-Design-Assets/`](REI-00-Standalone-Starter/Rei-Ayanami/03-Design-Assets/) | Artwork and separated fabrication layers |
+| [`04-EDA-Project/`](REI-00-Standalone-Starter/Rei-Ayanami/04-EDA-Project/) | Native source tree and single-file EDA archive |
+| [`05-Manufacturing/`](REI-00-Standalone-Starter/Rei-Ayanami/05-Manufacturing/) | Final Gerber package and order specification |
+| [`06-Validation/`](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/) | Acceptance records and full-resolution previews |
+| [`08-Docs/`](REI-00-Standalone-Starter/Rei-Ayanami/08-Docs/) | Engineering workflow |
 
-REI-00 has no official affiliation, endorsement or authorization. The characters, names and related visual elements belong to their respective rights holders. No license for third-party art is granted. [khara fan-creation guidelines](https://www.khara.co.jp/guideline-en/)
+[Engineering changelog](REI-00-Standalone-Starter/Rei-Ayanami/CHANGELOG.md)
+
+## Rights and credits
+
+REI-00 is unofficial, non-commercial fan art based on *Neon Genesis Evangelion*. Its characters, setting, names, and related visual elements belong to their respective rights holders. The project claims no official affiliation, endorsement or authorization. This repository grants no license to third-party artwork. Clearance for sharing artwork, renders, and manufacturing files depends on the intended use.

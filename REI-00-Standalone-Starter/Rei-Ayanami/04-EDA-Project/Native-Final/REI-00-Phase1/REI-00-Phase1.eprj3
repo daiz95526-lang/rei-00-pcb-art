@@ -1,0 +1,96 @@
+{
+  "name": "REI-00-Phase1",
+  "owner_uuid": "d2dab0f666b74c7790aa87e40181403c",
+  "creator_uuid": "d2dab0f666b74c7790aa87e40181403c",
+  "created_at": "2026-12-02 09:56:17",
+  "updated_at": "2026-12-02 09:56:17",
+  "modifier_uuid": "d2dab0f666b74c7790aa87e40181403c",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "28bbe07368dbafd8",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "28bbe07368dbafd8",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicUpdatePcb": true,
+          "nonElectronicAddIntoBom": false
+        }
+      }
+    }
+  },
+  "profile": {
+    "boards": {
+      "83b6305963b1e586": {
+        "uuid": "83b6305963b1e586",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "d01c22731ba62a76": {
+        "uuid": "d01c22731ba62a76",
+        "name": "Schematic1",
+        "board": "83b6305963b1e586",
+        "source": "",
+        "version": "1796115791259",
+        "updateTime": 1796115791259
+      }
+    },
+    "sheets": {
+      "6a68cc0e23f16054": {
+        "uuid": "6a68cc0e23f16054",
+        "title": "P1",
+        "schematic_uuid": "d01c22731ba62a76",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796115791259",
+        "updateTime": 1796115791259
+      }
+    },
+    "pcbs": {
+      "adfc02d99c45099c": {
+        "uuid": "adfc02d99c45099c",
+        "title": "PCB1",
+        "board": "83b6305963b1e586",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796183912669",
+        "updateTime": 1796183912669
+      }
+    },
+    "panels": {
+      "96ba8ae4d85ad0f1": {
+        "uuid": "96ba8ae4d85ad0f1",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "d2dab0f666b74c7790aa87e40181403c"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

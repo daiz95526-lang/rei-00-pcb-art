@@ -1,0 +1,103 @@
+{
+  "deleted": [
+    "3645a5dd74502daa",
+    "6b015c98e9d518fd",
+    "263bc9d1951e3f9c",
+    "9eb98a6b795a4bac",
+    "96ebf942d2cd127d",
+    "54e479b64548bbdb"
+  ],
+  "saved": true,
+  "finalImgCount": 6,
+  "finalImgs": [
+    {
+      "id": "ebbf479fa14a646d",
+      "layer": 3,
+      "x": -497.59842519685037,
+      "y": 553.8188976377953,
+      "w": 2419.448818897638,
+      "h": 3621.220472440945,
+      "rot": 0,
+      "mirror": false
+    },
+    {
+      "id": "da67ea980baa500d",
+      "layer": 4,
+      "x": -515.5906,
+      "y": 552.7953,
+      "w": 2430.748,
+      "h": 3618.5433000000003,
+      "rot": 0,
+      "mirror": true
+    },
+    {
+      "id": "005048c102e976ad",
+      "layer": 1,
+      "x": -543.3071,
+      "y": 583.3071,
+      "w": 2495.6693,
+      "h": 3676.7717,
+      "rot": 0,
+      "mirror": false
+    },
+    {
+      "id": "43f452c51e93a47b",
+      "layer": 5,
+      "x": -540.5512,
+      "y": 580.5512,
+      "w": 2490.1575,
+      "h": 3671.2598,
+      "rot": 0,
+      "mirror": false
+    },
+    {
+      "id": "4004755ee9f98b58",
+      "layer": 2,
+      "x": -543.3071,
+      "y": 583.3071,
+      "w": 2495.6693,
+      "h": 3676.7717,
+      "rot": 0,
+      "mirror": true
+    },
+    {
+      "id": "7a9c2702ecdb6c74",
+      "layer": 6,
+      "x": -540.5512,
+      "y": 580.5512,
+      "w": 2490.1575,
+      "h": 3671.2598,
+      "rot": 0,
+      "mirror": true
+    }
+  ],
+  "u1After": {
+    "x": -414.5276,
+    "y": -419.5668999999999,
+    "layer": 1,
+    "designator": "U1"
+  },
+  "attrReport": [
+    {
+      "aid": "ab984836cb2401f7e657dea61853a766f",
+      "key": "Footprint",
+      "val": "REI-00 Silk Mark",
+      "valueVisible": false
+    },
+    {
+      "aid": "ab984836cb2401f7ee0",
+      "key": "Designator",
+      "val": "U1",
+      "valueVisibleAfter": false
+    },
+    {
+      "aid": "ab984836cb2401f7e0",
+      "key": "Device",
+      "val": "REI-00 Board Mark",
+      "valueVisible": false
+    }
+  ],
+  "drcCount": 0,
+  "drc": [],
+  "pcbInfo": "工程标题: \t\tREI-00-Phase1\r\n板子标题: \t\tBoard1\r\nPCB 标题: \t\tPCB1\r\n时间: \t\t2026-12-02 11:58:35\r\n\r\n板子尺寸: \t\t65mm x 95mm\r\n板子面积: \t\t...\r\n铜箔面积: \t\t顶层 ... 利用率 ...\r\n露铜面积: \t\t总计 ... 利用率 ...\r\n层: \t\t总计 22, 铜箔层 2\r\n\r\n器件: \t\t1\r\n封装: \t\t1\r\n元件: \t\t总计 1,顶层 1,底层 0\r\n焊盘: \t\t总计 0, 顶面表贴 0,底面表贴 0,金属化孔 0, 非金属化孔 0\r\n网络: \t\t总计 0, 未布线 0\r\n测试点: \t\t网络总数 0, 有测试点的网络 0, 测试点覆盖率 0%\r\n \t\t总计 0, 顶面测试点 0, 底面测试点 0\r\n\r\n挖槽区域: \t\t0\r\n过孔: \t\t总计 0, 通孔 0, 盲埋孔 0\r\n铺铜区域: \t\t0\r\n导线长度: \t\t0mm\r\n\r\n"
+}

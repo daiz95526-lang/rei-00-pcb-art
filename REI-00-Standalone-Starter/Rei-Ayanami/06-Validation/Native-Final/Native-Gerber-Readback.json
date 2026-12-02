@@ -1,0 +1,81 @@
+{
+  "gerber_zip_sha256": "c67cc62e1e6a42626001b4add003eca22f261097a0f0e1ef6ff84bdd3a49c9ca",
+  "gerber_zip_files": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Gerber_DrillDrawingLayer.GDD",
+    "FlyingProbeTesting.json",
+    "PCB下单必读.txt"
+  ],
+  "board_mm": [
+    65.0,
+    95.0
+  ],
+  "corner_radii_mm": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+  ],
+  "board_area_mm2": 6171.565798,
+  "Front": {
+    "enig_mm2": 446.265393,
+    "opening_without_copper_mm2": 0.0,
+    "copper_edge_clearance_mm": 0.744237,
+    "mask_edge_clearance_mm": 0.817103,
+    "silk_edge_clearance_mm": 1.467,
+    "copper_islands": 79,
+    "copper_spacing_mm": 0.150637,
+    "copper_pairs_lt_0_127": 0,
+    "copper_pairs_lt_0_150": 0,
+    "mask_islands": 79,
+    "opening_spacing_mm": 0.289959,
+    "silk_to_opening_mm": 0.18214,
+    "silk_over_opening_mm2": 0.0,
+    "mask_outside_cu_minus_0_03_mm2": 0.0,
+    "mask_outside_cu_minus_0_05_mm2": 0.0,
+    "vanished_copper_0_20mm": 0,
+    "vanished_mask_0_20mm": 0,
+    "vanished_silk_0_15mm": 0,
+    "vanished_silk_0_20mm": 0,
+    "baseline_iou": {
+      "copper": 0.962174,
+      "opening": 0.953628,
+      "silk": 0.94242
+    }
+  },
+  "Back": {
+    "enig_mm2": 595.166206,
+    "opening_without_copper_mm2": 0.0,
+    "copper_edge_clearance_mm": 0.743307,
+    "mask_edge_clearance_mm": 0.816938,
+    "silk_edge_clearance_mm": 1.462724,
+    "copper_islands": 62,
+    "copper_spacing_mm": 0.138697,
+    "copper_pairs_lt_0_127": 0,
+    "copper_pairs_lt_0_150": 6,
+    "mask_islands": 62,
+    "opening_spacing_mm": 0.281915,
+    "silk_to_opening_mm": 0.191644,
+    "silk_over_opening_mm2": 0.0,
+    "mask_outside_cu_minus_0_03_mm2": 0.0,
+    "mask_outside_cu_minus_0_05_mm2": 0.0,
+    "vanished_copper_0_20mm": 0,
+    "vanished_mask_0_20mm": 0,
+    "vanished_silk_0_15mm": 0,
+    "vanished_silk_0_20mm": 0,
+    "baseline_iou": {
+      "copper": 0.965001,
+      "opening": 0.955875,
+      "silk": 0.8953
+    }
+  },
+  "total_enig_mm2": 1041.4316,
+  "enig_percent_single_side": 16.874674,
+  "enig_percent_dual_side": 8.437337
+}
