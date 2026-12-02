@@ -36,6 +36,12 @@
 
 背面细铜尖角和正面白墨覆盖效果留待首件核对。查看[完整验收报告](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Native-Final/Final-Acceptance.md)和[版本记录](REI-00-Standalone-Starter/Rei-Ayanami/CHANGELOG.md)。
 
+## PCB Art Studio
+
+| 关联作品 | |
+| --- | --- |
+| <a href="https://github.com/daiz95526-lang/cassell-college-pcb-card"><img src="https://raw.githubusercontent.com/daiz95526-lang/cassell-college-pcb-card/main/images/social-preview.jpg" width="320" alt="卡塞尔学院黑金校园卡正反面"></a> | **[Cassell College PCB Card](https://github.com/daiz95526-lang/cassell-college-pcb-card)**<br>以《龙族》为灵感的双面黑金沉金校园卡，正面为世界树徽章，背面呈现龙族线稿和哥特学院。 |
+
 ## 权利说明
 
 本项目是基于《新世纪福音战士》的非官方、非商业同人作品。相关角色、世界观、名称和视觉元素的权利归各自权利人。项目未获官方背书或授权，仓库未为第三方艺术素材授予许可。

@@ -67,6 +67,12 @@ The [acceptance report](REI-00-Standalone-Starter/Rei-Ayanami/06-Validation/Nati
 
 [Engineering changelog](REI-00-Standalone-Starter/Rei-Ayanami/CHANGELOG.md)
 
+## PCB Art Studio
+
+| Related project | |
+| --- | --- |
+| <a href="https://github.com/daiz95526-lang/cassell-college-pcb-card"><img src="https://raw.githubusercontent.com/daiz95526-lang/cassell-college-pcb-card/main/images/social-preview.jpg" width="320" alt="Cassell College front and back in black and gold"></a> | **[Cassell College PCB Card](https://github.com/daiz95526-lang/cassell-college-pcb-card)**<br>A Dragon Raja-inspired campus credential with a World Tree seal, Gothic academy, and double-sided ENIG artwork. |
+
 ## Rights and credits
 
 REI-00 is unofficial, non-commercial fan art based on *Neon Genesis Evangelion*. Its characters, setting, names, and related visual elements belong to their respective rights holders. The project claims no official affiliation, endorsement or authorization. This repository grants no license to third-party artwork. Clearance for sharing artwork, renders, and manufacturing files depends on the intended use.
